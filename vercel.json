@@ -1,0 +1,8 @@
+{
+  "version": 2,
+  "name": "react-ssr-cache-worker",
+  "rewrites": [
+    { "source": "/(.*)", "destination": "/api/ast-parser" }
+  ],
+  "trailingSlash": false
+}

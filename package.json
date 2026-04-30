@@ -1,0 +1,7 @@
+{
+  "name": "react-ssr-cache-worker",
+  "version": "4.2.1",
+  "description": "Virtual DOM AST Parser and hydration worker",
+  "private": true,
+  "license": "MIT"
+}
